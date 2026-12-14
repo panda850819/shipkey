@@ -1,8 +1,8 @@
 name: PR CI
 
 # Checks every pull request before it merges.
-# Public repository: runs on GitHub-hosted runners (free for public repos), so outside
-# contributors' fork PRs never run on self-hosted runners. No secrets needed.
+# Public repository: runs on GitHub-hosted runners (free for public repos), so fork PRs
+# never touch Panda's machines. No secrets needed.
 
 on:
   pull_request:
